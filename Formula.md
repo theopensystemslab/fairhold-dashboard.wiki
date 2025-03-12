@@ -58,37 +58,3 @@ plateau = 0.15
 Using `affordability` as in input means that the less affordable housing is in an area, the greater the discount. 
 
 The use of a `max` formula and plateau means that the discount will never exceed 85% off, and this would only be in areas where housing is highly unaffordable. 
-
-
-
-
-
-
-
-
-
-**Development cost of a typical equivalent new building** This is the expected development cost of a home on that site. We can estimate this based on [CostModelling’s construction index data](https://costmodelling.com/building-costs). 
-
-So, for example if the local market property price for the proposed type of home is £280,000, and developing a home on that land would cost £220,000, then the market value of the land is £60,000.
-
-If they wished to, the Freeholder could instead commission a professional valuation of the land. They might do this if the site is atypical for its neighbourhood, for example due to contamination, topography, special planning restrictions, views or adjacencies. Any valuation report should be made transparently available as part of the property listing.
-
-Next, we need to apply the Fairhold discount. This is determined by a shared formula. 
-
-```
-The value of the Fairhold plot = The Market value of the land x Fairhold discount formula
-```
-
-The amount of discount varies according to this graph:
-
-![2409_fairhold formula affordability.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/d2306134-7ae0-417c-8db3-cdd87c524efa/47c13b1e-477a-4beb-bf30-90d761dc6c57/2409_fairhold_formula_affordability.png)
-
-Where **Affordability** Is calculated by dividing average local property prices by regional mean gross disposable household income (based on [data from the ONS](https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/regionalgrossdisposablehouseholdincomegdhi)). 
-
-What this is doing is making sure that in areas where property is more expensive relative to  incomes (such as London) incomes become the driving factor, and the discount is greater (the biggest land discount you can get is 15% of market value), but in areas where property is not as expensive relative to incomes (such as Middlesborough) the discount is less. 
-
-This is not dissimilar to how social rent is calculated, however with Fairhold the discount applies only to the land, not the house.
-
-Another rule in the Fairhold formula is that, even in areas with residential land values that are effectively zero or negative, Fairhold plots can never be priced at less than £1. Making land available for almost-free in these areas has the effect of inviting people to come and build homes, creating jobs, neighbourhood renewal and economic activity. Some people and organisations may build ‘starter homes’ that can be added-to and improved later.
-
-If governments want to encourage development in those areas the best thing they can do is not subsidise private developers to build, but invest into community infrastructure (such as schools, nurseries or green transport links). This would have the effect of raising location values, while Fairhold would keep the homes affordable.
