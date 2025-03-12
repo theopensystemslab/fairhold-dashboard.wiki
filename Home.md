@@ -5,7 +5,7 @@ For information on how to run the calculator locally, see our [README](https://g
 For specific documentation on the classes and functions used, please clone the repo and run `npm run docs`, which should generate `/docs` using [Typedoc](https://typedoc.org/). 
 
 # Contents
-[Fairhold formula](./Formula.md)
-[Depreciation formula](./Depreciation.md)
-[Data and sources](./Data.md)
-[Changelog](./Changelog.md)
+1. [Fairhold formula](./Formula.md)
+2. [Depreciation formula](./Depreciation.md)
+3. [Data and sources](./Data.md)
+4. [Changelog](./Changelog.md)
