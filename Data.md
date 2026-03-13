@@ -4,19 +4,23 @@ A set of scripts that organise datasets into formats suitable for the calculator
 
 ## Build prices
 
-Source: [CostModelling](https://costmodelling.com/building-costs) (July 2023 release)
+Source: [CostModelling](https://costmodelling.com/building-costs) (July 2025 release)
+
+Accessed March 2026
 
 ## Gas bills
 
-Source: [DESNZ Annual domestic energy bills (2024) 2.3.3](https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics#history)
+Source: [DESNZ Annual domestic energy bills 2.2.3](https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics#history) (2025 release)
 
 Contains public sector information licensed under the Open Government Licence v3.0.
 
-Accessed January 2025
+Accessed March 2026
 
 ## Gross disposable household income (GDHI)
 
-Source: [IFS](ifs.org.uk/data-items/median-household-incomes-region)
+Source: [IFS](https://ifs.org.uk/data-items/median-household-incomes-region) (2024 release)
+
+Accessed March 2026
 
 ## House price index (HPI)
 
@@ -26,13 +30,15 @@ Contains public sector information licensed under the Open Government Licence v3
 
 Accessed November 2023.
 
-## ITL lookup
+## ITL, LAD & Postcode lookup
 
-[ONS Geoportal](https://geoportal.statistics.gov.uk/documents/cdb629f13c8f4ebc86f30e8fe3cddda4/about)
+[Local Authority District (April 2025) to LAU1 to ITL3 to ITL2 to ITL1 (January 2025) Lookup in the UK](https://geoportal.statistics.gov.uk/datasets/6b9e75300d464335a4164b3da52f5ba1_0/explore)
+
+[Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK](https://geoportal.statistics.gov.uk/datasets/7fc55d71a09d4dcfa1fd6473138aacc3/about)
 
 Source: Office for National Statistics licensed under the Open Government Licence v.3.0.
 
-Accessed November, 2023.
+Accessed March, 2026.
 
 ## Price paid data
 
@@ -40,15 +46,15 @@ Source: [HM Land Registry](https://www.gov.uk/government/statistical-data-sets/p
 
 Contains public sector information licensed under the Open Government Licence v3.0.
 
-2021 data used, accessed February 2024.
+2025 data used, accessed March, 2026.
 
 ## Private rent
 
-Source: [ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/privaterentalmarketsummarystatisticsinengland)
+Source: [ONS](https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics)
 
 Contains public sector information licensed under the Open Government Licence v3.0.
 
-2022 data used, accessed January 2024.
+January 2025 data used, accessed March 2026.
 
 ## Social rent
 
@@ -56,7 +62,7 @@ Source: [GOV UK](https://www.gov.uk/government/publications/direction-on-the-ren
 
 Contains public sector information licensed under the Open Government Licence v3.0.
 
-2021 data used, accessed February 2024.
+2021 data used, accessed February 2024 with further adjustments accessed March 2026
 
 # Additional figures, reports
 - CO2e per kwh of gas demand: [Carbon Independent](https://www.carbonindependent.org/15.html#:~:text=Natural%20gas&text=Older%20gas%20meters%20measure%20gas,kg%20%2F%20kWh%20%5B9%5D%20)
